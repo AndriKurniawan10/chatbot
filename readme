@@ -1,0 +1,48 @@
+# Chatbot Node.js
+
+Chatbot ini dibuat menggunakan Node.js dan EJS. Sistem chat hanya dapat digunakan oleh user yang sudah terdaftar.
+
+## Fitur Utama
+- Chat hanya untuk user yang sudah register/login.
+- Tampilan sederhana dengan EJS.
+
+## Instalasi
+
+1. Clone repository:
+   ```bash
+   git clone https://github.com/AndriKurniawan10/chatbot.git
+   cd chatbot
+   ```
+
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+3. Jalankan aplikasi:
+   ```bash
+   npm start
+   ```
+   atau
+   ```bash
+   node app.js
+   ```
+
+## Cara Penggunaan
+
+1. Buka aplikasi di browser (`localhost:PORT`).
+2. Register akun baru.
+3. Login menggunakan akun yang sudah terdaftar.
+4. Setelah login, fitur chat akan aktif.
+
+## Struktur Folder (Contoh)
+- `views/` : berisi file EJS untuk tampilan.
+- `routes/` : rute untuk register, login, dan chat.
+- `public/` : aset statis (css, js).
+- `app.js` : file utama aplikasi.
+
+## Kontribusi
+Silakan buat issue atau pull request jika ingin menambahkan fitur atau menemukan bug.
+
+## Lisensi
+MIT
