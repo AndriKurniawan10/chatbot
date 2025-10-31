@@ -1,0 +1,18 @@
+<%- include("layout", {
+  body: `
+  <div class="chat-container">
+    <div class="chat-box">
+      ${messages.map(m => `
+        <div class="message ${m.sender}">
+          <p>${m.text}</p>
+        </div>
+      `).join("")}
+    </div>
+
+    <form action="/chat" method="POST" class="chat-form">
+      <input type="text" name="message" placeholder="Ketik pesan..." required />
+      <button type="submit">Kirim</button>
+    </form>
+  </div>
+  `
+}) %>
